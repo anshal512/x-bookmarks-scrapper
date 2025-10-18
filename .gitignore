@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Local data
+data/
+*.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+chromedriver.log
